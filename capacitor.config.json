@@ -1,0 +1,10 @@
+{
+  "appId": "pk.playwise.app",
+  "appName": "Play Wise",
+  "webDir": "www",
+  "backgroundColor": "#FFF7E8",
+  "android": {
+    "backgroundColor": "#FFF7E8",
+    "allowMixedContent": false
+  }
+}
